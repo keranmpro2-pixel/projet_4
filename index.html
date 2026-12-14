@@ -7,26 +7,24 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Shrikhand&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.scss">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/index.css">
     <script src="https://kit.fontawesome.com/811daa2de1.js" crossorigin="anonymous"></script>
 </head>
 <body>
     
-    <div class="main">
         <header>
             <nav class="navbar">
-                <button class="navbar__button">
-                    <i class="fa-solid fa-arrow-left-long"></i>
-                </button>
-                <img class="navbar__logo" src="images/logo/ohmyfood.png">
+                <img class="navbar__logo" src="images/logo/ohmyfood@2x.svg" alt="logo">
             </nav>
 
             <div class="location">
-                <img class="location__image" src="images/icons/Pin.png">
+                <img class="location__image" src="images/icons/Pin.png" alt="">
                 <p class="location__text">Paris, Belleville</p>
             </div>
         </header>
 
+        <main>
         <section class="main-info">
             <div class="info">
                 <h1 class="info__title">Réservez le menu qui vous convient</h1>
@@ -38,83 +36,95 @@
         <section class="functioning">
             <h2>Fonctionnement</h2>
             <div class="functioning__container">
-                <arcticle class="card">
-                    <img src="images/icons/mobile-screen-button.png">
-                    <p>Choisissez un restaurant</p>
-                </arcticle>
-                <arcticle class="card">
-                    <img src="images/icons/list-ul.png">
-                    <p>Composez votre menu</p>
-                </arcticle>
-                <arcticle class="card">
-                    <img src="images/icons/store.png">
-                    <p>Dégustez au restaurant</p>
-                </arcticle>
+
+                <article class="step">
+                    <span class="step__number">1</span>
+                    <img src="images/icons/mobile-screen-button.png" alt="">
+                    <h3 class="step__title">Choisissez un restaurant</h3>
+                </article>
+                <article class="step">
+                    <span class="step__number">2</span>
+                    <img src="images/icons/list-ul.png" alt="">
+                    <h3 class="step__title">Composez votre menu</h3>
+                </article>
+                <article class="step">
+                    <span class="step__number">3</span>
+                    <img src="images/icons/store.png" alt="">
+                    <h3 class="step__title">Dégustez au restaurant</h3>
+                </article>
             </div>
         </section>
 
         <section class="restaurants">
-            <h2>Restaurants</h2>
-            <div class="restaurants__card">
-                <a>
-                    <article class="card">
-                        <img src="images/restaurants/jay-wennington-N_Y88TWmGwA-unsplash.jpg">
-                        <div>
+            <div class="restaurant__title">
+                <h2>Restaurants</h2>
+            </div>
+            
+            <div class="restaurants__list">
+                <article class="card">
+                    <a href="#">
+                        <img src="images/restaurants/jay-wennington-N_Y88TWmGwA-unsplash.jpg" alt="La palette du goût">
+                        <div class="card__info">
                             <h3>La palette du goût</h3>
                             <p>Ménilmontant</p>
-                            <button class="card__button">
-                                <i class="fa-regular fa-heart"></i>
-                            </button>
-                            
                         </div>
-                    </article>
-                </a>
-                <a>
-                    <article class="card">
-                        <img src="images/restaurants/stil-u2Lp8tXIcjw-unsplash.jpg">
-                        <div>
+                    </a>
+                    <span class="badge">Nouveau</span>
+                    <button class="card__button">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+                </article>
+
+                <article class="card">
+                    <a href="#">
+                        <img src="images/restaurants/stil-u2Lp8tXIcjw-unsplash.jpg" alt="La note enchantée">
+                        <div class="card__info">
                             <h3>La note enchantée</h3>
                             <p>Charonne</p>
-                            <button class="card__button">
-                                <i class="fa-regular fa-heart"></i>
-                            </button>
                         </div>
-                    </article>
-                </a>
-                <a>
-                    <article class="card">
-                        <img src="images/restaurants/toa-heftiba-DQKerTsQwi0-unsplash.jpg">
-                        <div>
+                    </a>
+                    <span class="badge">Nouveau</span>
+                    <button class="card__button">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+                </article>
+
+                <article class="card">
+                    <a href="#">
+                        <img src="images/restaurants/toa-heftiba-DQKerTsQwi0-unsplash.jpg" alt="À la française">
+                        <div class="card__info">
                             <h3>À la française</h3>
                             <p>Cité Rouge</p>
-                            <button class="card__button">
-                                <i class="fa-regular fa-heart"></i>
-                            </button>
                         </div>
-                    </article>
-                </a>
-                <a>
-                    <article class="card">
-                        <img src="images/restaurants/louis-hansel-shotsoflouis-qNBGVyOCY8Q-unsplash.jpg">
-                        <div>
+                    </a>
+                    <button class="card__button">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+                </article>
+                
+                <article class="card">
+                    <a href="#">
+                        <img src="images/restaurants/louis-hansel-shotsoflouis-qNBGVyOCY8Q-unsplash.jpg" alt="Le délice des sens">
+                        <div class="card__info">
                             <h3>Le délice des sens</h3>
                             <p>Folie-Méricourt</p>
-                            <button class="card__button">
-                                <i class="fa-regular fa-heart"></i>
-                            </button>
                         </div>
-                    </article>
-                </a>
+                    </a>
+                    <button class="card__button">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+                </article>
             </div>
         </section>
+        </main>
 
         <footer>
                 <h3>ohmyfood</h3>
                 <div class="footer__container">
                     <div class="footer__link">
-                        <img src="images/icons/couvert.png">
+                        <img src="images/icons/couvert.png" alt="couvert">
                         <p>Proposer un restaurant</p>
-                        <img src="images/icons/main_serrer.png">
+                        <img src="images/icons/main_serrer.png" alt="main_serrer">
                         <p>Devenir partenaire</p>
                     </div>
                     <div class="footer__info">
@@ -123,7 +133,6 @@
                     </div>
                 </div>
         </footer>
-    </div>
 
 </body>
 </html>

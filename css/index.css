@@ -1,0 +1,47 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 375px;
+  font-family: "Roboto", sans-serif;
+}
+
+.navbar {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 20px;
+}
+
+.location {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 17px;
+  background: #EAEAEA;
+}
+
+.info {
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  flex-wrap: wrap;
+  box-sizing: border-box;
+}
+.info .info__title {
+  max-width: 275px;
+  font-size: 24px;
+  padding-top: 10px;
+}
+.info .info__subtitle {
+  max-width: 315px;
+  margin: 0;
+  font-size: 18px;
+  padding-bottom: 30px;
+  color: #353535;
+  font-weight: 300;
+}/*# sourceMappingURL=index.css.map */

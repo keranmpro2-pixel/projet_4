@@ -1,0 +1,11 @@
+@use "variables";
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-width: 375px;
+    font-family: variables.$font-texte;
+}

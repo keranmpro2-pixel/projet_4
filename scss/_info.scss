@@ -1,24 +1,42 @@
 @use "variables";
+@use "base";
 
 .info {
     display: flex;
     justify-content: center;
     text-align: center;
+    align-items: center;
     flex-wrap: wrap;
     box-sizing: border-box;
+    flex-direction: column;
 
     .info__title {
-        max-width: 275px;
+        min-width: 275px;
         font-size: 24px;
-        padding-top: 10px;
+        padding: 20px 50px 0px 50px;
+
     }
 
     .info__subtitle {
-        max-width: 315px;
+        min-width: 315px;
         margin: 0;
         font-size: 18px;
         padding-bottom: 30px;
         color: variables.$gris-fonce;
         font-weight: 300;
     }
+    
+    .info__button {
+        min-width: 218px;
+        flex-direction: row;
+        padding: 15px 20px 15px 20px;
+        border: none;
+        border-radius: 30px;
+        font-size: 16px;
+        font-weight: 600;
+        color: variables.$blanc;
+        background: linear-gradient(variables.$secondaire, variables.$primaire);
+        
+    }
 }
+

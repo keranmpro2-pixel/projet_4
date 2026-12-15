@@ -3,10 +3,11 @@
 $primaire: #9356DC;
 $secondaire: #FF79DA;
 $tertiaire: #99E2D0;
+$background: #F6F6F6;
 
 // Couleurs complémentaires
 
-$blanc: #F3F3F3;
+$blanc: #FFFFFF;
 $gris: #EAEAEA;
 $gris-fonce:#353535;
 $vert-fonce: #008766;
@@ -17,3 +18,7 @@ $bleu-fonce: #003A68;
 
 $font-titre: "Shrikhand", cursive;
 $font-texte: "Roboto", sans-serif;
+
+// Style
+
+$ombre-bloc: 0 4px 12px rgba(0, 0, 0, 0.2);

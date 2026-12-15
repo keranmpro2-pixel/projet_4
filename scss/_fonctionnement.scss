@@ -1,0 +1,46 @@
+@use "variables";
+@use "base";
+
+.functioning {
+    display: flex;
+    flex-direction: column;
+    padding: 20px 20px 30px 20px;
+
+    .functioning__title {
+        font-size: 24px;
+        font-weight: 700;
+    }
+}
+
+.step {
+    display: flex;
+    position: relative;
+    align-items: center;
+    gap : 30px;
+    padding: 10px;
+    margin-bottom: 30px;
+    border-radius: 30px;
+    box-shadow: variables.$ombre-bloc;
+    background: variables.$background;
+
+    .step__title {
+        font-size: 16px;
+    }
+
+    .step__image {
+        padding-left: 30px;
+    }
+
+    .step__number {
+        position: absolute;
+        text-align: center;
+        font-size: 14px;
+        left: -12px;
+        width: 24px;
+        height: 24px;
+        line-height: 23px;
+        background: variables.$primaire;
+        color: variables.$blanc;
+        border-radius: 50%;
+    }
+}

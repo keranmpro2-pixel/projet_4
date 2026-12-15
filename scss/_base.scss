@@ -9,4 +9,10 @@ body {
     margin: 0;
     min-width: 375px;
     font-family: variables.$font-texte;
+    background: variables.$background;
+
+    .functioning{
+        background: variables.$blanc;
+    }
+
 }

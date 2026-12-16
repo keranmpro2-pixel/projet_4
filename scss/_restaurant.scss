@@ -1,0 +1,66 @@
+@use "variables";
+@use "base";
+
+.restaurants {
+    padding: 40px 20px 40px 20px;
+}
+
+.restaurants__list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.card {
+    position: relative;
+    border-radius: 15px;
+    background: variables.$blanc;
+
+    &__link {
+        color: inherit;
+        text-decoration: none;
+    }
+
+    &__image {
+        object-fit: cover;
+        height: 150px;
+        width: 100%;
+        border-top-left-radius: 15px;
+        border-top-right-radius: 15px;
+    }
+
+    &__info {
+        padding: 15px;
+        
+        .card__title {
+            margin : 0px;
+        }
+        .card__text {
+            margin : 3px 0px 0px 0px;
+        }
+    }
+
+    &__badge {
+        position: absolute;
+        top: 10px;
+        right: 10px;
+        padding: 7px 11px 7px 11px;
+        font-size: 14px;
+        font-weight: 500;
+        border-radius: 2px;
+        color: variables.$vert-fonce;
+        background-color: variables.$tertiaire;
+    }
+
+    &__button {
+        position: absolute;
+        width: 21;
+        height: 22;
+        right: 20px;
+        bottom: 30px;
+        font-size: 22px;
+        border: none;
+        background: none;
+        cursor: pointer;
+    }
+}

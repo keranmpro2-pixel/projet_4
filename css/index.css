@@ -17,9 +17,19 @@ body .functioning {
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 100%;
   padding: 20px;
   box-shadow: 0 2px 2px rgba(0, 0, 0, 0.1);
+}
+.navbar .navbar__button {
+  position: absolute;
+  width: 100%;
+  left: 20px;
+  font-size: 23px;
+  color: #353535;
+  text-decoration: none;
+}
+.navbar i {
+  color: inherit;
 }
 
 .functioning {
@@ -118,12 +128,11 @@ body .functioning {
   font-size: 22px;
   border: none;
   background: none;
-  cursor: pointer;
 }
 
 .footer {
   background: #353535;
-  padding: 20px;
+  padding: 10px 20px 10px 20px;
   color: #FFFFFF;
 }
 .footer__title {

@@ -8,7 +8,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Shrikhand&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/menu.css">
+    <link rel="stylesheet" href="css/menus.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css" integrity="sha512-MV7K8+y+gLIBoVD59lQIYicR65iaqukzvf/nwasF0nqhPay5w/9lJmVM2hMDcnK1OnMGCdVK+iQrJ7lzPJQd1w==" crossorigin="anonymous" referrerpolicy="no-referrer">
 </head>
 
@@ -24,20 +24,21 @@
     </header>
 
     <main>
-    <section class="menu">
-        <div class="menu__image">
-            <img src="images/restaurants/toa-heftiba-DQKerTsQwi0-unsplash.jpg">
-        </div>
+    <section class="plats">
+        <img class="plats__image" src="images/restaurants/toa-heftiba-DQKerTsQwi0-unsplash.jpg">
+    
+    <div class="menu">
         <div class="menu__head">
-            <h2 class="menu__title">
+            <h1 class="menu__title">
                 À la française
-            </h2>
+            </h1>
             <button class="menu__fav-button">
                 <i class="fa-regular fa-heart"></i>
             </button>
         </div>
         <div class="menu__container">
             <div class="menu__entrees">
+                <h2 class="menu__category">ENTRÉES</h2>
                 <article class="menu__card">
                     <h3 class="menu__subtitle">
                         Tartare de poulpe acidulé
@@ -67,6 +68,7 @@
                 </article>
             </div>
             <div class="menu__plats">
+                <h2 class="menu__category">PLATS</h2>
                 <article class="menu__card">
                     <h3 class="menu__subtitle">
                         Coquilles Saint-Jacques
@@ -96,6 +98,7 @@
                 </article>
             </div>
             <div class="menu__desserts">
+                <h2 class="menu__category">DESSERTS</h2>
                 <article class="menu__card">
                     <h3 class="menu__subtitle">
                         Pétales de violettes glacés
@@ -124,9 +127,10 @@
                     <span class="menu__euro">23€</span>
                 </article>
 
-                <button class="menu__button">Commander</button>
             </div>
+            <button class="menu__button">Commander</button>
         </div>
+    </div>
     </section>    
     </main>
 

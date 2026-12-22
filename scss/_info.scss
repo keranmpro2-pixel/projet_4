@@ -39,11 +39,14 @@
         box-shadow: variables.$ombre-bloc;
         transition: 0.3s;
         cursor: pointer;
+        transition: transform 400ms;
     }
     
     &__button:hover {
         filter: brightness(1.15);
         box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+        transform: scale(1.01);
+        
     }
     
 }

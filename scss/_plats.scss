@@ -39,6 +39,14 @@
         font-size: 22px;
         border: none;
         background: none;
+        cursor: pointer;
+        
+        &:hover i, &:focus i {
+            background: linear-gradient(variables.$secondaire, variables.$primaire);
+            font-weight: 900;
+            background-clip: text;
+            color: transparent;
+        }
     }
 
     .menu__category {
@@ -90,6 +98,14 @@
         color: variables.$blanc;
         background: linear-gradient(variables.$secondaire, variables.$primaire);
         box-shadow: variables.$ombre-bloc;
+        transition: 0.3s;
+        cursor: pointer;
+        
+    }
+    
+    &__button:hover {
+        filter: brightness(1.15);
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
     }
 }
 

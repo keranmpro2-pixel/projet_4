@@ -121,13 +121,21 @@ body .functioning {
 }
 .card__button {
   position: absolute;
+  border: none;
+  background: none;
+  cursor: pointer;
   width: 21;
   height: 22;
   right: 20px;
   bottom: 30px;
   font-size: 22px;
-  border: none;
-  background: none;
+}
+.card__button:hover i, .card__button:focus i {
+  background: linear-gradient(#FF79DA, #9356DC);
+  font-weight: 900;
+  -webkit-background-clip: text;
+          background-clip: text;
+  color: transparent;
 }
 
 .footer {
@@ -202,4 +210,10 @@ body .functioning {
   color: #FFFFFF;
   background: linear-gradient(#FF79DA, #9356DC);
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  transition: 0.3s;
+  cursor: pointer;
+}
+.info__button:hover {
+  filter: brightness(1.15);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
 }/*# sourceMappingURL=index.css.map */

@@ -66,6 +66,14 @@ body .functioning {
   font-size: 22px;
   border: none;
   background: none;
+  cursor: pointer;
+}
+.menu .menu__fav-button:hover i, .menu .menu__fav-button:focus i {
+  background: linear-gradient(#FF79DA, #9356DC);
+  font-weight: 900;
+  -webkit-background-clip: text;
+          background-clip: text;
+  color: transparent;
 }
 .menu .menu__category {
   font-size: 16px;
@@ -113,6 +121,12 @@ body .functioning {
   color: #FFFFFF;
   background: linear-gradient(#FF79DA, #9356DC);
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  transition: 0.3s;
+  cursor: pointer;
+}
+.menu__button:hover {
+  filter: brightness(1.15);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
 }
 
 .footer {

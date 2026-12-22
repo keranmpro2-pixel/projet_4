@@ -54,12 +54,24 @@
 
     &__button {
         position: absolute;
+        border: none;
+        background: none;
+        cursor: pointer;
         width: 21;
         height: 22;
         right: 20px;
         bottom: 30px;
         font-size: 22px;
-        border: none;
-        background: none;
+        
+        &:hover i, &:focus i {
+            background: linear-gradient(variables.$secondaire, variables.$primaire);
+            font-weight: 900;
+            background-clip: text;
+            color: transparent;
+        }
     }
+    
+
+
+    
 }

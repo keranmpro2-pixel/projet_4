@@ -77,6 +77,7 @@
         position: relative;
         flex-direction: column;
         overflow: hidden; 
+        width: 349px;
         padding: 15px;
         margin-bottom: 15px;
         border-radius: 20px;
@@ -127,6 +128,7 @@
     .menu__card:hover .menu__check {
         transform: scaleX(1);
     }
+    
 
     .menu__euro {
         position: absolute;
@@ -136,12 +138,23 @@
     }
 
     .menu__card:hover .menu__euro {
-        right: 65px;
+        right: 75px;
+    }
+
+    .menu__card:hover .menu__subtitle {
+        width: 66%;
+    }
+
+    .menu__card:hover .menu__accompagnement {
+        width: 76%;
     }
 
     .menu__subtitle {
         margin: 0;             
         font-size: 18px;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
     }
 
     .menu__accompagnement {
@@ -149,6 +162,9 @@
         margin-top: 5px;
         font-size: 14px;
         padding-right: 30px;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
     }
     .menu__euro {
         position: absolute;

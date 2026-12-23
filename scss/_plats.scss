@@ -2,6 +2,20 @@
 @use "variables";
 
 
+@keyframes arrivee {
+
+    from {
+        opacity: 0;
+        transform: translateX(-60px); 
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0); 
+    }
+}
+
+
 .plats {
     &__image {
         width: 100%;
@@ -67,6 +81,26 @@
         border-radius: 20px;
         box-shadow: variables.$ombre-bloc;
         background: variables.$background;
+        animation: arrivee 0.5s both;
+    }
+
+    .menu__entrees .menu__card {
+        &:nth-of-type(1) { animation-delay: 0s; }
+        &:nth-of-type(2) { animation-delay: 0.2s; }
+        &:nth-of-type(3) { animation-delay: 0.4s; }
+        &:nth-of-type(4) { animation-delay: 0.6s; }
+    }
+
+    .menu__plats .menu__card {
+        &:nth-of-type(1) { animation-delay: 0.6s; }
+        &:nth-of-type(2) { animation-delay: 0.8s; }
+        &:nth-of-type(3) { animation-delay: 1s; }
+    }
+
+    .menu__desserts .menu__card {
+        &:nth-of-type(1) { animation-delay: 1.2s; }
+        &:nth-of-type(2) { animation-delay: 1.4s; }
+        &:nth-of-type(3) { animation-delay: 1.6s; }
     }
 
     .menu__subtitle {

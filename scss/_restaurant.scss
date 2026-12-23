@@ -64,7 +64,7 @@
         font-size: 22px;
         
         &:hover i, &:focus i {
-            background: linear-gradient(variables.$secondaire, variables.$primaire);
+            background: linear-gradient(variables.$primaire, variables.$secondaire);
             font-weight: 900;
             background-clip: text;
             color: transparent;

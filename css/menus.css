@@ -97,6 +97,7 @@ body .functioning {
   display: flex;
   position: relative;
   flex-direction: column;
+  overflow: hidden;
   padding: 15px;
   margin-bottom: 15px;
   border-radius: 20px;
@@ -133,6 +134,36 @@ body .functioning {
 }
 .menu .menu__desserts .menu__card:nth-of-type(3) {
   animation-delay: 1.6s;
+}
+.menu .menu__check {
+  position: absolute;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: 60px;
+  background: #99E2D0;
+  color: #FFFFFF;
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform 0.3s;
+}
+.menu .menu__check i {
+  font-size: 20px;
+}
+.menu .menu__card:hover .menu__check {
+  transform: scaleX(1);
+}
+.menu .menu__euro {
+  position: absolute;
+  bottom: 12px;
+  right: 15px;
+  transition: right 0.3s;
+}
+.menu .menu__card:hover .menu__euro {
+  right: 65px;
 }
 .menu .menu__subtitle {
   margin: 0;
